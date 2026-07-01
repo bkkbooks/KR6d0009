@@ -1,0 +1,199 @@
+canonical_identifier: bkk:krp/KR6d0009/v1
+canonical_location: https://kanripo.org/bkk/KR6d0009/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華經玄籤備撿
+  identifiers:
+    alt_id:
+    - X28n0588
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X28/X28n0588.xml
+    old_id: X28n0588
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0009_000.yaml, hash: 'sha256:5597a15e00ffa91d4a49719926a1455150f98210f7e640a47194ae73e671c0e7'}
+  - {seq: 1, filename: KR6d0009_001.yaml, hash: 'sha256:482da90768318f9f765205858949032b0a091c509fb24e8f049d610acd32eaff'}
+  - {seq: 2, filename: KR6d0009_002.yaml, hash: 'sha256:38ea9ae057531051d9eb841f1f1cdba4e7daa8ea19a4b7f32ab0ebd6562b8ea8'}
+  - {seq: 3, filename: KR6d0009_003.yaml, hash: 'sha256:ea0fdbf85c8fe91cdd5ecb913d5a5bfb8986414fdc04474c5b834c53c404d9cb'}
+  - {seq: 4, filename: KR6d0009_004.yaml, hash: 'sha256:7117ecf6039d990a5e8828f14b84020a068d8bd5f1109ea351a7db6d9ef65886'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0009_000.markers.yaml, hash: 'sha256:a733723e43f29c50e201f7318a738a52034e7a50f08a63806349b5093dbf4021'}
+  - {seq: 1, role: markers, filename: assets/KR6d0009_001.markers.yaml, hash: 'sha256:81b9926f0435b7539c130fbbc38f08dac614a85f74535cf394718ee6e59b2fb5'}
+  - {seq: 2, role: markers, filename: assets/KR6d0009_002.markers.yaml, hash: 'sha256:0679cb9859fb657bb3ce8cf6f18b5bedaca836386ae4087575b42bfc0c81d78e'}
+  - {seq: 3, role: markers, filename: assets/KR6d0009_003.markers.yaml, hash: 'sha256:c904c2057cf816a6dbfab075e51ca9471f5695de0e3a586ee3cb2db37a36ab3d'}
+  - {seq: 4, role: markers, filename: assets/KR6d0009_004.markers.yaml, hash: 'sha256:1e9255310dfea2fe77c94f8a8c15e927db937d0ede42b06019e0163f6dc7c47d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0009_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 588-A 玄籤備撿序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16566
+  label: 玄籤備撿卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 緣起序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-mulu-2
+    span:
+    - body
+    - 1245
+    - 1245
+  label: 釋籤卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-mulu-3
+    span:
+    - body
+    - 5276
+    - 5276
+  label: 釋籤卷第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-mulu-4
+    span:
+    - body
+    - 7423
+    - 7423
+  label: 釋籤卷第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0009_X_001-mulu-5
+    span:
+    - body
+    - 12736
+    - 12736
+  label: 釋籤卷第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0009_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 14654
+  label: 玄籤備撿卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0009_X_002-mulu-1
+    span:
+    - body
+    - 9246
+    - 9246
+  label: 釋籤卷第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0009_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 15341
+  label: 玄籤備撿卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0009_X_003-mulu-1
+    span:
+    - body
+    - 1426
+    - 1426
+  label: 釋籤卷第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0009_X_003-mulu-2
+    span:
+    - body
+    - 4609
+    - 4609
+  label: 釋籤卷第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0009_X_003-mulu-3
+    span:
+    - body
+    - 8476
+    - 8476
+  label: 釋籤卷第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0009_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 11622
+  label: 玄籤備撿卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0009_X_004-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 釋籤卷第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0009_X_004-mulu-2
+    span:
+    - body
+    - 4052
+    - 4052
+  label: 釋籤卷第十
+  type: mulu
+  level: 1
+hash: sha256:63372467bfc88e1777dcc78aa6a3df43c7371cbd77426297c12408fabdb9991f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

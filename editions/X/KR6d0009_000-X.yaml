@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6d0009/x/v1/juan/0
+seq: 0
+front:
+  text: 玄籤備撿序丹丘沙門有嚴述昔我祖以輔教為重任如來所遣行如來事斯之謂乎所著釋籤十卷其詞典其理詣適足為敏於學者因茲以了玄文因玄以洞經目因目以達心要而入甘露之門以此其或後學習讀未久尚患玄籤之文其言隱而難援引影而略雖遲回於簡編之間何暇尋究他文以博聞見愚甞於元豐年中幸藉講貫次更銳意撿討遂輙加註釋以易其難以廣其略文中有傳寫筆誤者又刊正之豈獨自防違繆亦以少毗晚秀修學之美析為四卷以備撿閱因命曰備撿或達者讀之無謂加水於乳投石糅金以參合衒惑為誚時第七寶葉新天子即位改元元祐丙寅夏五月哉生魄再治始於樝庵序
+  hash: sha256:751377c122de4cbe8256921cf446cfbb8bf3e34c3767ed519b6c81d153be20f9
+  markers:
+  - {type: 序, offset: 0, content: No. 588-A 玄籤備撿序, id: KR6d0009_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法華經玄籤備撿
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X28/X28n0588.xml
+    old_id: X28n0588
+hash: sha256:3d8a56bad26756b18334fccd238eaefe47f4db57feb415ff8186b9aebaebbcde
