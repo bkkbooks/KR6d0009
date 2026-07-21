@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0009_000-X.yaml, hash: 'sha256:3d8a56bad26756b18334fccd238eaefe47f4db57feb415ff8186b9aebaebbcde'}
+  - {seq: 0, filename: KR6d0009_000-X.yaml, hash: 'sha256:8ff9888ea3f63d2d37676db12cc23f514400e2009fd45ea6593c824865f1545f'}
   - {seq: 1, filename: KR6d0009_001-X.yaml, hash: 'sha256:014f969304762d4bd450371377761b7924693c5e3c27dc9eb4cb44b1392673b6'}
   - {seq: 2, filename: KR6d0009_002-X.yaml, hash: 'sha256:bffbb71d4f233f7572ecf747809dc9c9cecaa4e5794bd855a7db2700f32c825f'}
   - {seq: 3, filename: KR6d0009_003-X.yaml, hash: 'sha256:4ef6834f7d884317a10949ff3cac3ae223cc4e4d1aa80b224010d8e32069da08'}
   - {seq: 4, filename: KR6d0009_004-X.yaml, hash: 'sha256:f311271581f5df055db3f1cbf878df4e2cd99d66cc945b69cf935f005f9b81ae'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0009_000-X.markers.yaml, hash: 'sha256:d05e502bf24aae8d7692ea38e3f3c055f099948da416af93cd19e40713ee23d8'}
+  - {seq: 0, role: markers, filename: assets/KR6d0009_000-X.markers.yaml, hash: 'sha256:ac21bfb64934d22a95189645c6982fda6afa210981e63faf2faeac7a9324bb97'}
   - {seq: 1, role: markers, filename: assets/KR6d0009_001-X.markers.yaml, hash: 'sha256:b55fc45e7c7cba6cb591eb299d19fca2d3fd58cf5a14bc25d349f3059f8b1a83'}
   - {seq: 2, role: markers, filename: assets/KR6d0009_002-X.markers.yaml, hash: 'sha256:dc63af43a7c58a0308d2ffe42128aab7a4d2cdb710ec462e071de06ebd50861a'}
   - {seq: 3, role: markers, filename: assets/KR6d0009_003-X.markers.yaml, hash: 'sha256:8ea79d0a827b6e7458a1c4d7972fb9d02e617bf5fd8ea11e23b2754c454a07d2'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0009_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 588-A 玄籤備撿序
@@ -191,4 +191,4 @@ table_of_contents:
   label: 釋籤卷第十
   type: mulu
   level: 1
-hash: sha256:7fff9ebcea949abfb8cd01a6a79df0d4183b3017f54dd682dafe0047767b5765
+hash: sha256:3592323188f12aa77a814e459782f4bd6a93fd91646bbcb0115dfec7872eac23

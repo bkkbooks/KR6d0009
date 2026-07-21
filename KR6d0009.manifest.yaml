@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0009_000.yaml, hash: 'sha256:5597a15e00ffa91d4a49719926a1455150f98210f7e640a47194ae73e671c0e7'}
+  - {seq: 0, filename: KR6d0009_000.yaml, hash: 'sha256:aa195369340397d3fa579bff33707fa04ad932e3861b45f897f27bd5657eef2d'}
   - {seq: 1, filename: KR6d0009_001.yaml, hash: 'sha256:289f6cfb18dfa1b06ba63e66903dd0801238024b3a5874164d33432c4e4ab0ce'}
   - {seq: 2, filename: KR6d0009_002.yaml, hash: 'sha256:43f1e94acac8f432754abc21749f82f4c4be7db1e78e92c2f29469c701183884'}
   - {seq: 3, filename: KR6d0009_003.yaml, hash: 'sha256:bfb3bc15fef7073f76dbfc86eff257f88d140d739c8a054438f4efb8db48c2c0'}
   - {seq: 4, filename: KR6d0009_004.yaml, hash: 'sha256:851d68f075998b24d2d86df6689f78c591e548961936895221b31523b6669015'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0009_000.markers.yaml, hash: 'sha256:71d569e2a849a25e1f1712938f5cee1d1e6319fb7cd062e2f71dc88af90fd500'}
+  - {seq: 0, role: markers, filename: assets/KR6d0009_000.markers.yaml, hash: 'sha256:78d2105249691668d9607b99d7a58dfddab2f0b211843abcf32d7cbc30ab9b76'}
   - {seq: 1, role: markers, filename: assets/KR6d0009_001.markers.yaml, hash: 'sha256:a14d23a81a25aeb9cde0a0c48c0085c6ed8157abe701636d1d751cd463f0cde1'}
   - {seq: 2, role: markers, filename: assets/KR6d0009_002.markers.yaml, hash: 'sha256:4b2bec07c0c3e3aa21ffb56d7648db561089f981b1548f97909e749bd7143924'}
   - {seq: 3, role: markers, filename: assets/KR6d0009_003.markers.yaml, hash: 'sha256:b63120b78d5664b8dfb2d4127c5a5ee613547a7b246ff2fd230ff14c0d4b4943'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0009_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 588-A 玄籤備撿序
@@ -193,7 +193,7 @@ table_of_contents:
   label: 釋籤卷第十
   type: mulu
   level: 1
-hash: sha256:573e62668dc4470b8d33793662a861944e15fbbd044e9201ab800937a29e95a1
+hash: sha256:85a0ca42e211e387c3bf834569c6c888c1ecda1f8808a4d173c997d7e19ca067
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
